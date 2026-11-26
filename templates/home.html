@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title> 
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='css/style.css') }}">
+</head>
+<body class="{{ theme }}">
+    <header>
+    <h3>Kangati Amuktha</h3>
+    <div class="theme-buttons">
+            <form action="/theme" method="post">
+                <input type="hidden" name="theme" value="light">
+                <button type="submit" class="theme-btn"> ☀ Light </button>
+            </form>
+            <form action="/theme" method="post">
+                <input type="hidden" name="theme" value="dark">
+                <button type="submit" class="theme-btn">  ☾ Dark </button>
+            </form>
+        </div>
+    <nav>
+        <a href="/home">Home</a>
+        <a href="/about">About</a>
+        <a href="/skills">Skills</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+  <section class="home">
+    <div class="content">
+        <h3>Hello, I'm</h3>
+        <h1>Kangati Amuktha</h1>
+        <h2>Python Developer</h2>
+        <p>Passionate Computer Science graduate interested in building practical applications and solving real-world problems. Skilled in Python, SQL,
+        FastAPI and Generative AI.</p>
+        <div class="buttons">
+            <a href="/projects" class="btn">View My Work</a>
+            <a href="/contact" class="btn second">Get In Touch</a>
+        </div>
+    </div>
+    <div class="profile">
+        <img src="./static/image/muktha.jpg" alt="Amuktha">
+    </div>   
+</section>

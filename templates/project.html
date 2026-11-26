@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet"
+          href="{{ url_for('static', path='css/style.css') }}">
+</head>
+<body>
+    <section id="projects" class="projects">
+    <h2>Featured Projects</h2>
+    <p>Some of my recent work</p>
+    <div class="projects-container">
+        <div class="project-card">
+            <div class="project-image"></div>
+            <div class="project-content">
+                <h3>Bank Management System</h3>
+                <p>
+                    Developed a simple banking system to manage customer accounts and transactions.
+                    Implemented account creation,depost,withdrawal and bankchecking
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>MySql</span>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image"></div>
+            <div class="project-content">
+                <h3>CineSage AI</h3>
+                <p>
+                   CineSage AI is a Genarative AI tool that helps users analyze and get information about movies and media using AI.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>LangChain</span>
+                    <span>Hugging Face</span>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image"></div>
+            <div class="project-content">
+                <h3>Onboading Legal Service</h3>
+                <p>
+                    Developed a web platform to connect clients with legal professionals using HTML,CSS and Mysql.
+                </p>
+                <div class="tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>  
+                    <span>Mysql</span>                 
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>

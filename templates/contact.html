@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='css/style.css') }}">
+</head>
+<body>
+    <section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <p class="contact-subtitle">
+    </p>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Contact Me</h3>
+            <p>
+                <strong>Email:</strong>
+                amukthaamuktha523@gmail.com
+            </p>
+            <p>
+                <strong>Phone:</strong>
+                +91 7013968177
+            </p>
+            <p>
+                <strong>Location:</strong>
+                Hyderabad, Telangana
+            </p>
+            <div class="social-links">
+    <a href="https://www.linkedin.com/in/your-username/" target="_blank">
+        LinkedIn
+    </a><br>
+    <br>
+    <a href="https://github.com/Amuktha20" target="_blank">
+        GitHub
+    </a>
+</div>
+  </div>
+<form action="/contact" method="POST" class="contact-form">
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="text" name="subject" placeholder="Subject" required>
+    <textarea name="message" placeholder="Message" required></textarea>
+    <button type="submit">Send Message</button>
+</form>
+    </div>
+</section>
+</body>
+</html>
